@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh">
+<html lang="en" data-lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="高云龙（Yunlong Gao）的学术主页，研究方向为低计数PET重建、定量PET与可信医学影像人工智能。">
+  <meta name="description" content="Yunlong Gao's academic homepage, featuring research on low-count PET reconstruction, quantitative PET, and trustworthy AI for medical imaging.">
   <meta name="theme-color" content="#f4f1e9">
   <meta name="color-scheme" content="light">
   <title>Yunlong Gao | PET Imaging &amp; Medical AI</title>
@@ -14,9 +14,9 @@
   <script>
     document.documentElement.classList.add('js');
     try {
-      if (localStorage.getItem('site-language') === 'en') {
-        document.documentElement.dataset.lang = 'en';
-        document.documentElement.lang = 'en';
+      if (localStorage.getItem('site-language') === 'zh') {
+        document.documentElement.dataset.lang = 'zh';
+        document.documentElement.lang = 'zh-CN';
       }
     } catch (error) {}
   </script>
@@ -1401,7 +1401,7 @@
           <li><a href="#background"><span class="zh">经历</span><span class="en">Background</span></a></li>
           <li><a href="#contact"><span class="zh">联系</span><span class="en">Contact</span></a></li>
         </ul>
-        <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch to English">EN</button>
+        <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch to Chinese">中</button>
         <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-controls="navLinks" aria-expanded="false"><span></span><span></span><span></span></button>
       </div>
     </nav>
@@ -1722,7 +1722,7 @@
         root.dataset.lang = lang;
         root.lang = lang === 'zh' ? 'zh-CN' : 'en';
         toggle.textContent = lang === 'zh' ? 'EN' : '中';
-        toggle.setAttribute('aria-label', lang === 'zh' ? 'Switch to English' : '切换到中文');
+        toggle.setAttribute('aria-label', lang === 'zh' ? '切换到英文' : 'Switch to Chinese');
         if (primaryNav) primaryNav.setAttribute('aria-label', lang === 'zh' ? '主导航' : 'Primary navigation');
         if (topicList) topicList.setAttribute('aria-label', lang === 'zh' ? '研究主题' : 'Research topics');
         if (countRail) countRail.setAttribute('aria-label', lang === 'zh' ? '从低计数到定量PET的研究轨迹' : 'Low-count to quantitative PET trajectory');
@@ -1737,9 +1737,9 @@
         menuToggle.setAttribute('aria-label', open ? (isZh ? '关闭导航' : 'Close navigation') : (isZh ? '打开导航' : 'Open navigation'));
       }
 
-      let savedLanguage = 'zh';
-      try { savedLanguage = localStorage.getItem('site-language') || 'zh'; } catch (error) {}
-      setLanguage(savedLanguage === 'en' ? 'en' : 'zh');
+      let savedLanguage = 'en';
+      try { savedLanguage = localStorage.getItem('site-language') || 'en'; } catch (error) {}
+      setLanguage(savedLanguage === 'zh' ? 'zh' : 'en');
 
       toggle.addEventListener('click', function () {
         setLanguage(root.dataset.lang === 'zh' ? 'en' : 'zh');
